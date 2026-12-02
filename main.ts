@@ -7,7 +7,8 @@ import { join } from "node:path";
 const MAX_CHARS = 140;
 const MAX_WORDS = 20;
 
-const LINE = "I've been leaning toward the window for a week. Not for the light. For the neighbour, who waters hers.";
+// Revision 2: fewer words, and the accusation lands on the last word.
+const LINE = "Been leaning toward the window all week. Not for the light. For your neighbour. She waters hers.";
 
 function check(text: string): string {
   const t = text.trim();
